@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.git/
+logs/
+chroma_store/
+.venv/
+venv/
+.pytest_cache/
